@@ -1,0 +1,10 @@
+# binaries
+/mudra
+*.exe
+*.test
+*.out
+dist/
+
+# local baselines
+.mudra.json
+*.mudra.json
